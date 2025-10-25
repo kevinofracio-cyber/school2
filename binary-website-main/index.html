@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Binary Code Explorer | Understanding Binary Systems</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+
+<body>
+    <div class="binary-bg"></div>
+    <div class="binary-text" id="binaryText"></div>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-code"></i>
+                <span>BinaryExplorer</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#understanding" class="active">Understanding Binary Codes</a></li>
+                    <li><a href="#uses-significance" class="active">Uses & Significance</a></li>
+                    <li><a href="#types-conversion" class="active">Types & Conversion</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="understanding">
+        <div class="container">
+            <h1>Understanding Binary Codes</h1>
+            <p>Discover the fundamental language of computers - the simple yet powerful system of 1s and 0s that powers
+                our digital world.</p>
+            <a href="#understanding" class="btn">Explore Binary</a>
+        </div>
+    </section>
+
+    <section id="meaning">
+        <div class="container">
+            <h2 class="section-title">Meaning of Binary Codes</h2>
+            <div class="card">
+                <h3><i class="fas fa-question-circle"></i> What are Binary Codes?</h3>
+                <p>Binary code is a system of representing text, computer processor instructions, or any other data
+                    using a two-symbol system. The two symbols are typically "0" and "1", representing the OFF and ON
+                    states of electrical signals in digital circuits.</p>
+                <p>Think of binary code as the most fundamental language that computers understand. While humans use a
+                    decimal system (base-10) with digits from 0 to 9, computers use a binary system (base-2) with only 0
+                    and 1.</p>
+
+                <div class="bit-visualization">
+                    <div class="bit bit-1">1</div>
+                    <div class="bit bit-0">0</div>
+                    <div class="bit bit-1">1</div>
+                    <div class="bit bit-1">1</div>
+                    <div class="bit bit-0">0</div>
+                    <div class="bit bit-0">0</div>
+                    <div class="bit bit-1">1</div>
+                    <div class="bit bit-0">0</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="importance">
+        <div class="container">
+            <h2 class="section-title">Importance of Binary Codes</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3><i class="fas fa-microchip"></i> Digital Foundation</h3>
+                    <p>Binary code is the fundamental language of all digital devices. Modern computers process data
+                        using transistors that have two states: on (1) and off (0). This simple binary foundation makes
+                        digital systems reliable and efficient.</p>
+                </div>
+                <div class="card">
+                    <h3><i class="fas fa-universal-access"></i> Universal Representation</h3>
+                    <p>Everything in computing - numbers, text, images, sounds, and videos - is ultimately represented
+                        using binary code. This universal representation allows different systems to process and
+                        exchange information seamlessly.</p>
+                </div>
+                <div class="card">
+                    <h3><i class="fas fa-bolt"></i> Simplicity & Reliability</h3>
+                    <p>The binary system's simplicity makes it extremely reliable. With only two states to distinguish,
+                        digital circuits can operate accurately even in the presence of electrical noise or signal
+                        degradation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="system">
+        <div class="container">
+            <h2 class="section-title">Binary Number System</h2>
+            <div class="card">
+                <h3><i class="fas fa-sort-numeric-down"></i> Base-2 Number System</h3>
+                <p>The binary number system is a base-2 numeral system that uses only two symbols: 0 and 1. Each digit
+                    in a binary number is called a bit (binary digit).</p>
+
+                <p>In the decimal system, each position represents a power of 10. In binary, each position represents a
+                    power of 2:</p>
+
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Binary Position</th>
+                            <th>Power of 2</th>
+                            <th>Decimal Value</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1st (rightmost)</td>
+                            <td>2<sup>0</sup></td>
+                            <td>1</td>
+                        </tr>
+                        <tr>
+                            <td>2nd</td>
+                            <td>2<sup>1</sup></td>
+                            <td>2</td>
+                        </tr>
+                        <tr>
+                            <td>3rd</td>
+                            <td>2<sup>2</sup></td>
+                            <td>4</td>
+                        </tr>
+                        <tr>
+                            <td>4th</td>
+                            <td>2<sup>3</sup></td>
+                            <td>8</td>
+                        </tr>
+                        <tr>
+                            <td>5th</td>
+                            <td>2<sup>4</sup></td>
+                            <td>16</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>For example, the binary number 1011 represents: (1 × 2³) + (0 × 2²) + (1 × 2¹) + (1 × 2⁰) = 8 + 0 + 2
+                    + 1 = 11 in decimal.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="bits-bytes">
+        <div class="container">
+            <h2 class="section-title">Bits and Bytes</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3><i class="fas fa-dot-circle"></i> What is a Bit?</h3>
+                    <p>A bit (short for binary digit) is the most basic unit of information in computing. It can have
+                        only one of two values: 0 or 1.</p>
+                    <p>Bits represent the fundamental building blocks of digital information. A single bit can represent
+                        two states (e.g., true/false, yes/no, on/off).</p>
+
+                    <div class="bit-visualization">
+                        <div class="bit bit-1">1</div>
+                        <div class="bit bit-0">0</div>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3><i class="fas fa-layer-group"></i> What is a Byte?</h3>
+                    <p>A byte is a unit of digital information that consists of 8 bits. It is the fundamental
+                        addressable unit in many computer architectures.</p>
+                    <p>One byte can represent 2<sup>8</sup> = 256 different values, ranging from 0 to 255. This is
+                        enough to represent all uppercase and lowercase letters, digits, and common punctuation marks.
+                    </p>
+
+                    <div class="bit-visualization">
+                        <div class="bit bit-0">0</div>
+                        <div class="bit bit-1">1</div>
+                        <div class="bit bit-0">0</div>
+                        <div class="bit bit-0">0</div>
+                        <div class="bit bit-1">1</div>
+                        <div class="bit bit-0">0</div>
+                        <div class="bit bit-1">1</div>
+                        <div class="bit bit-1">1</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3><i class="fas fa-weight-hanging"></i> Units of Digital Information</h3>
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Unit</th>
+                            <th>Size</th>
+                            <th>Equivalent</th>
+                            <th>Example</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Bit (b)</td>
+                            <td>1 binary digit</td>
+                            <td>0 or 1</td>
+                            <td>Single switch</td>
+                        </tr>
+                        <tr>
+                            <td>Byte (B)</td>
+                            <td>8 bits</td>
+                            <td>2<sup>8</sup> = 256 values</td>
+                            <td>Single character</td>
+                        </tr>
+                        <tr>
+                            <td>Kilobyte (KB)</td>
+                            <td>1,024 bytes</td>
+                            <td>2<sup>10</sup> bytes</td>
+                            <td>Short text document</td>
+                        </tr>
+                        <tr>
+                            <td>Megabyte (MB)</td>
+                            <td>1,024 kilobytes</td>
+                            <td>2<sup>20</sup> bytes</td>
+                            <td>Small image or song</td>
+                        </tr>
+                        <tr>
+                            <td>Gigabyte (GB)</td>
+                            <td>1,024 megabytes</td>
+                            <td>2<sup>30</sup> bytes</td>
+                            <td>Movie or software</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section id="converter">
+        <div class="container">
+            <h2 class="section-title">Binary Converter</h2>
+            <div class="binary-converter">
+                <h3 class="converter-title">Decimal to Binary Converter</h3>
+                <div class="converter-container">
+                    <div class="input-group">
+                        <label for="decimalInput">Enter a decimal number (0-255):</label>
+                        <input type="number" id="decimalInput" min="0" max="255" value="42">
+                    </div>
+                    <button class="btn" id="convertBtn">Convert to Binary</button>
+                    <div class="result" id="binaryResult">Binary: 00101010</div>
+                </div>
+
+                <div class="bit-visualization" id="bitVisualization">
+                    <!-- Bits will be generated by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== Binary Codes Explorer | Uses & Significance ====== -->
+    <section id="uses-significance">
+        <div class="binary-bg"></div>
+        <div class="container">
+            <h2 class="section-title">Uses & Significance</h2>
+            <p class="section-intro">
+                Explore how binary codes shape our modern world — from powering every
+                device we use to defining the universal language of technology.
+            </p>
+
+            <div class="vertical-timeline">
+                <!-- Applications -->
+                <div class="vtimeline-item left" id="applications">
+                    <div class="card fade-in">
+                        <h3><i class="fas fa-microchip"></i> Applications in Technology</h3>
+                        <p>
+                            Binary codes are used in almost every digital device we use today.
+                            They serve as the language of computers, allowing machines to process,
+                            store, and communicate information. Computers, smartphones, and other
+                            digital devices rely on binary to display images, play music, and even
+                            connect to the internet.
+                        </p>
+                        <div class="icon-group">
+                            <i class="fas fa-desktop"></i>
+                            <i class="fas fa-mobile-alt"></i>
+                            <i class="fas fa-server"></i>
+                            <i class="fas fa-wifi"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Advantages -->
+                <div class="vtimeline-item right" id="advantages">
+                    <div class="card fade-in" style="animation-delay: 0.2s">
+                        <h3><i class="fas fa-cogs"></i> Advantages of Binary Codes</h3>
+                        <p>
+                            One of the biggest advantages of binary codes is their simplicity.
+                            Because they only use two symbols, 0 and 1, computers can easily
+                            understand and process them. They are also reliable — there’s less
+                            chance of confusion or error since devices can easily detect the two
+                            states: on and off.
+                        </p>
+                        <div class="binary-icons">
+                            <i class="fas fa-toggle-on"></i>
+                            <i class="fas fa-microchip"></i>
+                            <span class="binary-text">1 <span class="gray">/</span> 0</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Limitations -->
+                <div class="vtimeline-item left" id="limitations">
+                    <div class="card fade-in" style="animation-delay: 0.4s">
+                        <h3><i class="fas fa-exclamation-triangle"></i> Limitations of Binary Codes</h3>
+                        <p>
+                            However, binary codes also have a few limitations. They can be
+                            difficult for humans to read and understand, and they require more
+                            digits to represent large numbers. Despite this, their efficiency and
+                            reliability still make them the best system for computers and
+                            electronic devices.
+                        </p>
+                        <div class="binary-string">
+                            101010101001011010110010101010101001100...
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Importance -->
+                <div class="vtimeline-item right" id="importance">
+                    <div class="card fade-in" style="animation-delay: 0.6s">
+                        <h3><i class="fas fa-globe"></i> Importance in Modern Technology</h3>
+                        <p>
+                            Binary codes are the foundation of all digital technology. Without
+                            them, computers, smartphones, and even the internet wouldn’t exist.
+                            They make it possible for machines to perform calculations, store
+                            data, and communicate efficiently. In short, binary is the universal
+                            language of technology.
+                        </p>
+                        <div class="importance-visual">
+                            <i class="fas fa-laptop-code"></i>
+                            <i class="fas fa-mobile-alt"></i>
+                            <i class="fas fa-network-wired"></i>
+                            <i class="fas fa-globe"></i>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <!-- Summary -->
+            <div class="summary" id="summary">
+                <div class="card summary-card fade-in" style="animation-delay: 0.8s">
+                    <h3><i class="fas fa-clipboard-check"></i> Summary</h3>
+                    <p>
+                        Binary codes may seem simple, but they play a vital role in our lives.
+                        From phones to computers, they make digital communication and
+                        computation possible. Their simplicity, accuracy, and universal use
+                        make them one of the most important concepts in modern mathematics and
+                        technology.
+                    </p>
+                    <div class="summary-visual">
+                        <i class="fas fa-laptop"></i>
+                        <i class="fas fa-mobile-alt"></i>
+                        <i class="fas fa-brain"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== Binary Codes Explorer | Types & Conversion ====== -->
+<section id="types-conversion">
+    <div class="binary-bg"></div>
+    <div class="container">
+        <h2 class="section-title">Types and Conversion</h2>
+        <p class="section-intro">
+            Learn about common types of binary codes and how to convert between binary and decimal systems
+            with simple, easy-to-understand examples.
+        </p>
+
+        <div class="vertical-timeline">
+            <!-- Common Types -->
+            <div class="vtimeline-item left">
+                <div class="card fade-in">
+                    <h3><i class="fas fa-list"></i> Common Types of Binary Codes</h3>
+                    <p>
+                        There are several types of binary codes used for different purposes:
+                    </p>
+                    <ul>
+                        <li><strong>BCD (Binary Coded Decimal):</strong> Represents each decimal digit using four binary bits.</li>
+                        <li><strong>ASCII (American Standard Code for Information Interchange):</strong> Represents characters (letters, numbers, and symbols) using binary values.</li>
+                        <li><strong>Gray Code:</strong> A binary numbering system where two successive values differ in only one bit, minimizing errors.</li>
+                        <li><strong>Parity Code:</strong> Adds an extra bit to detect transmission errors in binary communication.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Binary to Decimal -->
+            <div class="vtimeline-item right">
+                <div class="card fade-in" style="animation-delay: 0.2s">
+                    <h3><i class="fas fa-exchange-alt"></i> Binary to Decimal Conversion</h3>
+                    <p>
+                        To convert a binary number to decimal, multiply each bit by 2 raised to the power of its position,
+                        starting from the rightmost bit (position 0), and sum all results.
+                    </p>
+                    <p><strong>Example:</strong> 1011 → (1×2³) + (0×2²) + (1×2¹) + (1×2⁰) = 8 + 0 + 2 + 1 = 11</p>
+                </div>
+            </div>
+
+            <!-- Decimal to Binary -->
+            <div class="vtimeline-item left">
+                <div class="card fade-in" style="animation-delay: 0.4s">
+                    <h3><i class="fas fa-retweet"></i> Decimal to Binary Conversion</h3>
+                    <p>
+                        To convert a decimal number to binary, divide the number by 2 repeatedly and record the remainders.
+                        The binary equivalent is the sequence of remainders read from bottom to top.
+                    </p>
+                    <p><strong>Example:</strong> 13 ÷ 2 → remainders 1, 0, 1, 1 → binary = 1101</p>
+                </div>
+            </div>
+
+            <!-- Simple Examples -->
+            <div class="vtimeline-item right">
+                <div class="card fade-in" style="animation-delay: 0.6s">
+                    <h3><i class="fas fa-lightbulb"></i> Simple Examples</h3>
+                    <table class="comparison-table">
+                        <thead>
+                            <tr>
+                                <th>Decimal</th>
+                                <th>Binary</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>2</td><td>10</td></tr>
+                            <tr><td>5</td><td>101</td></tr>
+                            <tr><td>8</td><td>1000</td></tr>
+                            <tr><td>15</td><td>1111</td></tr>
+                        </tbody>
+                        </table>
+                </div>
+            </div>
+        </div>
+
+        <div class="summary" id="conversion-summary">
+            <div class="card summary-card fade-in" style="animation-delay: 0.8s">
+                <h3><i class="fas fa-clipboard-check"></i> Summary</h3>
+                <p>
+                    Binary codes come in many forms, each serving a specific role in computing.
+                    Understanding how to convert between decimal and binary helps you grasp
+                    the logic that drives all digital systems.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-code"></i> BinaryExplorer
+                </div>
+                <div class="footer-links">
+                    <a href="#meaning">Meaning</a>
+                    <a href="#importance">Importance</a>
+                    <a href="#system">Binary System</a>
+                    <a href="#bits-bytes">Bits & Bytes</a>
+                    <a href="#converter">Converter</a>
+                    <a href="#applications">Applications</a>
+                    <a href="#advantages">Advantages</a>
+                    <a href="#limitations">Limitations</a>
+                    <a href="#importance">Importance</a>
+                    <a href="#summary">Summary</a>
+                    <a href="#types-conversion">Types & Conversion</a>
+
+                </div>
+                <div class="copyright">
+                    &copy; 2023 BinaryExplorer. Understanding the Language of Computers.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Generate binary text background
+        const binaryText = document.getElementById('binaryText');
+        const binaryChars = '01';
+        let binaryContent = '';
+
+        for (let i = 0; i < 2000; i++) {
+            binaryContent += binaryChars.charAt(Math.floor(Math.random() * binaryChars.length));
+            if (i % 100 === 0 && i !== 0) binaryContent += '<br>';
+        }
+
+        binaryText.innerHTML = binaryContent;
+
+        // Binary converter functionality
+        const decimalInput = document.getElementById('decimalInput');
+        const convertBtn = document.getElementById('convertBtn');
+        const binaryResult = document.getElementById('binaryResult');
+        const bitVisualization = document.getElementById('bitVisualization');
+
+        function decimalToBinary(decimal) {
+            return parseInt(decimal).toString(2).padStart(8, '0');
+        }
+
+        function updateBinaryResult() {
+            const decimalValue = decimalInput.value;
+            if (decimalValue < 0 || decimalValue > 255) {
+                binaryResult.textContent = 'Please enter a number between 0 and 255';
+                return;
+            }
+
+            const binaryValue = decimalToBinary(decimalValue);
+            binaryResult.textContent = `Binary: ${binaryValue}`;
+
+            // Update bit visualization
+            bitVisualization.innerHTML = '';
+            for (let i = 0; i < binaryValue.length; i++) {
+                const bit = document.createElement('div');
+                bit.className = `bit bit-${binaryValue[i]}`;
+                bit.textContent = binaryValue[i];
+                bitVisualization.appendChild(bit);
+            }
+        }
+
+        convertBtn.addEventListener('click', updateBinaryResult);
+        decimalInput.addEventListener('input', updateBinaryResult);
+
+        // Initialize with default value
+        updateBinaryResult();
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+
+                const targetId = this.getAttribute('href');
+                const targetSection = document.querySelector(targetId);
+
+                window.scrollTo({
+                    top: targetSection.offsetTop - 80,
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Update active navigation link on scroll
+        window.addEventListener('scroll', function () {
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('nav a');
+
+            let currentSection = '';
+
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 100;
+                if (window.scrollY >= sectionTop) {
+                    currentSection = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${currentSection}`) {
+                    link.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
